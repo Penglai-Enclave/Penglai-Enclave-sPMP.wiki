@@ -19,6 +19,6 @@ Some hacking tips are in [Hacking](https://github.com/Penglai-Enclave/Penglai-En
 
 ## Architecture
 
-![arch](images/arch.png)
+[[uploads/arch.png]]
 
 
