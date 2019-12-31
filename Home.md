@@ -14,7 +14,7 @@ And read the codes and some analysis of the implementation to know more details:
 - [sPMP qemu implementation](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/sPMP-implementation)
 - [SDK implementation](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Penglai-Enclave-SDK-Implementation)
 
-Some hacking tips are in 
+Some hacking tips are in [Hacking](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Hacking)
 
 
 ## Architecture
