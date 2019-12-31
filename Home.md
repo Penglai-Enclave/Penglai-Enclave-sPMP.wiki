@@ -6,6 +6,7 @@ After that, learn to write an eapp using Penglai,
 
 
 You can learn the details of hardware primitives (PMP and sPMP) used in Penglai:
+[Hardware extensions](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Penglai-Enclave-Hardware-Extensions)
 
 
 And read the codes and some analysis of the implementation to know more details:
