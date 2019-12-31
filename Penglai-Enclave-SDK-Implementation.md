@@ -1,8 +1,5 @@
 Penglai-Enclave's SDK includes two components: Enclave driver and enclave application SDK.
 
-**Outline**
-
-[[_TOC_]]
 
 ## Enclave Driver
 
