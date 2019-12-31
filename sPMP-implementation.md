@@ -9,7 +9,8 @@
   - [x] csr_spmpaddr0~15    **0x1b0~0x1bf**
   - [x] csr_spmpexcp     **0x145**
 
-![cpu_bits.h-1](uploads/b53447b12a612c4175d1e78f3633e8e6/cpu_bits.h-1.png)
+[[uploads/cpu_bits.h-1.png]]
+
 ![SPMPEXCP](uploads/9e772611a488c7649cc4b8e7e0b0ee9c/SPMPEXCP.png)
 
 ### Data structure
@@ -20,7 +21,7 @@
 - **pmp.h**
   - [x] date structures for spmp_table_t
 
-![pmp.h-1](uploads/2571fef571c38cda5aed106a77f1bf2f/pmp.h-1.png)
+[[uploads/pmp.h-1.png]]
 
 ### Enable sPMP
 
@@ -39,15 +40,15 @@
     - tlb fill
   - [x] add spmp_violation
 
-![cpu_helper.c-1](uploads/89332533a704eefef91ce83347b420ed/cpu_helper.c-1.png)
-![cpu_helper.c-2](uploads/1b7ed891c61804d2ebd811861a8a0636/cpu_helper.c-2.png)
+[[uploads/cpu_helper.c-1.png]]
+[[uploads/cpu_helper.c-2.png]]
 
 - **csr.c**
   - [x] csr function table
   - [x] define spmp_csr access priv to spmp
 
-![csr.c-1-1](uploads/7becb187a55d315058bc696ce1a1fdc7/csr.c-1-1.png)
-![csr.c-1-2](uploads/e7884b00ac66ad527c78230c8fb04442/csr.c-1-2.png)
+[[uploads/csr.c-1-1.png]]
+[[uploads/csr.c-1-2.png]]
 
 ### Main logic
 
@@ -58,7 +59,7 @@
 - **pmp.c**
   - [x] Everything except pmp_get_a_field and pmp_decode_napot
 
-![7](uploads/acd9472d1c49b1cca8710902175138f7/7.png)
+[[uploads/7.png]]
 
 # Test
 
