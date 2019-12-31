@@ -3,7 +3,7 @@
 ## The Penglai-Enclave
 You should start from [Getting Started with Penglai](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Getting-Started-with-Penglai-Enclave)
 
-After that, learn to write an eapp using Penglai,
+After that, learn to write an eapp using Penglai, [User Documentation](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Penglai-Enclave-User-Documentation)
 
 
 You can learn the details of hardware primitives (PMP and sPMP) used in Penglai:
