@@ -1,6 +1,6 @@
 Welcome to the Penglai-Enclave wiki!
 
-You should start from 
+You should start from [Getting Started with Penglai](https://github.com/Penglai-Enclave/Penglai-Enclave/wiki/Getting-Started-with-Penglai-Enclave)
 
 After that, learn to write an eapp using Penglai,
 
