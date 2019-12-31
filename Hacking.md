@@ -1,7 +1,7 @@
 
 ### How to import files into the image?
 
-Put files into the your-path-to-penglai-enclave/copy-files directory, the `./docker_cmd.sh build` and `./docker_cmd.sh run-qemu`.
+Put files into the your-path-to-penglai-enclave/copy-files directory, the `./docker_cmd.sh build` and `./docker_cmd.sh qemu`.
 
 You can see your files in the /root in the qemu.
 
